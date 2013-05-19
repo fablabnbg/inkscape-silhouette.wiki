@@ -8,7 +8,7 @@
 ### The machine in action; click the image below for a video!
 [![Klick for a video](https://github.com/jnweiger/inkscape-silhouette/wiki/2013-05-19_14.43.02.jpg)](http://www.youtube.com/watch?v=w2Vvs4lCslI)
 
-### See the Aluminum pen-holder? It's a fruit of my Father's milling machine.
+### See the Aluminum pen-holder? It's a fruit of my father's milling machine.
 ![Detail](https://raw.github.com/wiki/jnweiger/inkscape-silhouette/2013-05-19_14.39.52.jpg)
 
 
