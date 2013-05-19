@@ -7,5 +7,7 @@ Welcome to the inkscape-silhouette wiki!
 
 ![Detail](https://raw.github.com/wiki/jnweiger/inkscape-silhouette/2013-05-19_14.39.52.jpg)
 
+![Screenshot](https://raw.github.com/jnweiger/inkscape-silhouette/master/misc/screenshot_20130517.png)
+
 
 
