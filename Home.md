@@ -1,10 +1,11 @@
-## Welcome to the inkscape-silhouette wiki!
-
+## Welcome to inkscape-silhouette!
+Inspired by the power of inkscape, and studying several other projects that attempted to control machines with an inkscape extension (most notably InkCut and Eggbot), I've created my own version of an inkscape extension to control the Silhouette Cameo. I consider this a beta version, meaning it is fully functional judging from my tests so far, but I have a roadmap for further 'enhancements'. The photos below illustrate, what we have so far. Testers welcome; I need your feedback (especially from Windows users, please)!
+ 
 [![Silhouette Cameo](https://raw.github.com/wiki/jnweiger/inkscape-silhouette/silhouette_cameo.jpg)](https://github.com/jnweiger/inkscape-silhouette)
 
 ### Can you do this without a cutting mat?
-This is what is possible after saying 'from silhouette.Strategy import MatFree':
-
+This is what is possible after saying `from silhouette.Strategy import MatFree`:<br>
+Note how tiny and fragile these objects are! (80g printer paper)
 ![Tiny star and opensuse gecko](https://raw.github.com/wiki/jnweiger/inkscape-silhouette/2013-05-26_03.04.28.jpg)
 
 ### Extension -> Export -> sendto_silhouette Dialogue
