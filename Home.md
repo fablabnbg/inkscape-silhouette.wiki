@@ -1,6 +1,7 @@
 ## Welcome to the inkscape-silhouette wiki!
 
-[![Silhouette Cameo](http://www.silhouetteamerica.com/media/images/products/s/i/silhouette-cameo_03-l.jpg)](https://github.com/jnweiger/inkscape-silhouette)
+[![Silhouette Cameo](https://raw.github.com/wiki/jnweiger/inkscape-silhouette/
+silhouette_cameo.jpg)](https://github.com/jnweiger/inkscape-silhouette)
 
 ### Can you do this without a cutting mat?
 This is what is possible after saying 'from silhouette.Strategy import MatFree':
