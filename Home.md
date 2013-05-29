@@ -1,5 +1,7 @@
 ## Welcome to inkscape-silhouette!
-Inspired by the power of inkscape, and studying several other projects that attempted to control machines with an inkscape extension (most notably InkCut and Eggbot), I've created my own version of an inkscape extension to control the Silhouette Cameo. I consider this a beta version, meaning it is fully functional judging from my tests, but I have a roadmap for further 'enhancements'. The photos below illustrate what we have so far. Testers welcome; I need your feedback (especially from Windows users, please)!
+Inspired by the power of inkscape, and studying several other projects that attempted to control machines with an inkscape extension (most notably InkCut and Eggbot), I've created my own version of an inkscape extension to control the Silhouette Cameo, here is the code: [inkscape-silhouette.git](https://github.com/jnweiger/inkscape-silhouette).
+
+I consider this project in late beta state, meaning it is fully functional judging from my tests, but I have a roadmap for further 'enhancements'. The photos below illustrate what we have so far. Testers welcome; I need your feedback (especially from Windows users, please)!
  
 [![Silhouette Cameo](https://raw.github.com/wiki/jnweiger/inkscape-silhouette/silhouette_cameo.jpg)](https://github.com/jnweiger/inkscape-silhouette)
 
