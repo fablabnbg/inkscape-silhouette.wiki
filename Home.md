@@ -10,8 +10,10 @@ I consider this project in late beta state, meaning it is fully functional judgi
 * Navigate to your Downloads folder and double-click on **inkscape-silhouette-master.zip**
 * Click open the **inkscape-silhouette-master** folder.
 * Select the following three items (with Ctrl-Click): **silhouette**, **sendto_silhouette.inx**, and **sendto_silhouette.py**
-* Extract to My Computer **C:\Program files\Inkscape\share\extensions**
+* Extract to My Computer **C:\Program Files\Inkscape\share\extensions**
 * untested: if you have a Silhouette Studio CD, install the device driver. Then your Silhouette Cameo may show up as a printer device and the extension could now work. If not, installing **pywinusb** might help.
+* somehow(?) install **pywinusb** into **C:\Program Files\Inkscape\python\Lib\site-packages**
+* work more magic (please let me know if you succeed)
 * Restart inkscape
 
  
