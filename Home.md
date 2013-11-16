@@ -14,7 +14,8 @@ I consider this project in late beta state, meaning it is fully functional judgi
 ** X86 ONLY ARCHITECTURES:
   x86\libusb0.sys: x86 32-bit driver.
     Installs to Windows\system32\drivers\libusb0.sys
-
+* cd C:\Python27\Lib\pyusb-1.0.0b1
+  \Python27\python.exe setup.py install
 * Navigate to your Downloads folder and double-click on **inkscape-silhouette-master.zip**
 * Click open the **inkscape-silhouette-master** folder.
 * Select the following three items (with Ctrl-Click): **silhouette**, **sendto_silhouette.inx**, and **sendto_silhouette.py**
