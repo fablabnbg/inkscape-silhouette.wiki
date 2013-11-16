@@ -6,6 +6,7 @@ I consider this project in late beta state, meaning it is fully functional judgi
 ### Windows Installation ###
 
 * Download https://github.com/jnweiger/inkscape-silhouette/archive/master.zip
+* Download and install the free test version of **winzip** from http://www.winzip.com
 * Download and install http://sourceforge.net/projects/libusb-win32/files/libusb-win32-releases/
 ** x86\libusb0_x86.dll: x86 32-bit library. Must be renamed to libusb0.dll
     On 64 bit, Installs to Windows\syswow64\libusb0.dll.
@@ -14,7 +15,6 @@ I consider this project in late beta state, meaning it is fully functional judgi
   x86\libusb0.sys: x86 32-bit driver.
     Installs to Windows\system32\drivers\libusb0.sys
 
-* Download and install the free test version of **winzip** from http://www.winzip.com
 * Navigate to your Downloads folder and double-click on **inkscape-silhouette-master.zip**
 * Click open the **inkscape-silhouette-master** folder.
 * Select the following three items (with Ctrl-Click): **silhouette**, **sendto_silhouette.inx**, and **sendto_silhouette.py**
