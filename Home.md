@@ -5,16 +5,18 @@ I consider this project in late beta state, meaning it is fully functional judgi
 
 ### Windows Installation ###
 
-* Download https://github.com/jnweiger/inkscape-silhouette/archive/master.zip
 * Download and install the free test version of **winzip** from http://www.winzip.com
+* Download https://github.com/jnweiger/inkscape-silhouette/archive/master.zip
 * Download and install http://sourceforge.net/projects/libusb-win32/files/libusb-win32-releases/
-** x86\libusb0_x86.dll: x86 32-bit library. Must be renamed to libusb0.dll
-    On 64 bit, Installs to Windows\syswow64\libusb0.dll.
+ *  x86\libusb0_x86.dll: x86 32-bit library. Must be renamed to libusb0.dll<br>
+    On 64 bit, Installs to Windows\syswow64\libusb0.dll.<br>
     On 32 bit, Installs to Windows\system32\libusb0.dll.
-** X86 ONLY ARCHITECTURES:
-  x86\libusb0.sys: x86 32-bit driver.
+ * X86 ONLY ARCHITECTURES:<br>
+  x86\libusb0.sys: x86 32-bit driver.<br>
     Installs to Windows\system32\drivers\libusb0.sys
-* cd C:\Python27\Lib\pyusb-1.0.0b1
+* If you don't have python installed, then install the latest stable version.
+* Download and unpack http://sourceforge.net/projects/pyusb/
+* cd C:\Python27\Lib\pyusb-1.0.0b1<br>
   \Python27\python.exe setup.py install
 * Navigate to your Downloads folder and double-click on **inkscape-silhouette-master.zip**
 * Click open the **inkscape-silhouette-master** folder.
@@ -24,8 +26,8 @@ I consider this project in late beta state, meaning it is fully functional judgi
 * somehow(?) install **pywinusb** into **C:\Program Files\Inkscape\python\Lib\site-packages**
 * work more magic (please let me know if you succeed)
 * Restart inkscape
+* An error message 'ImportError: No module named usb.core' means you are close, but pyusb was not correctly installed. Please check, if there are multiple python installations in your system, e.g. one that came with inkscape.
 
- 
 [![Silhouette Cameo](https://raw.github.com/wiki/jnweiger/inkscape-silhouette/silhouette_cameo.jpg)](https://github.com/jnweiger/inkscape-silhouette)
 
 ### Can you do this without a cutting mat?
