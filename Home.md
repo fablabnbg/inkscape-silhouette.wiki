@@ -3,6 +3,10 @@ Inspired by the power of inkscape, and studying several other projects that atte
 
 I consider this project in late beta state, meaning it is fully functional judging from my tests, but I have a roadmap for further 'enhancements'. The photos below illustrate what we have so far. Testers welcome; I need your feedback (especially from Windows users, please)!
 
+### Linux one-Click install ###
+
+* https://software.opensuse.org/download.html?project=home%3Ajnweiger%3Afablab&package=inkscape-silhouette
+
 ### Windows Installation ###
 
 * Download and install the free test version of **winzip** from http://www.winzip.com
