@@ -5,8 +5,8 @@ I consider this project in late beta state, meaning it is fully functional judgi
 
 ### Linux installation ###
 
-* https://github.com/fablabnbg/inkscape-silhouette/releases
-  Scroll down to Downloads and click on the *.deb file.
+* https://github.com/fablabnbg/inkscape-silhouette/releases <br>
+  Scroll down to **Downloads** and click on the *.deb file.
 
 ### Windows Installation ###
 
