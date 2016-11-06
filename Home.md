@@ -5,9 +5,8 @@ I consider this project in late beta state, meaning it is fully functional judgi
 
 ### Linux installation ###
 
-* OBS one click install [home:jnweiger:fablab/inkscape-silhouette](https://software.opensuse.org/download.html?project=home%3Ajnweiger%3Afablab&package=inkscape-silhouette)
-
-* OBS build [home:jnweiger:fablab/inkscape-silhouette](https://build.opensuse.org/package/show/home:jnweiger:fablab/inkscape-silhouette)
+* https://github.com/fablabnbg/inkscape-silhouette/releases
+  Scroll down to Downloads and click on the *.deb file.
 
 ### Windows Installation ###
 
