@@ -8,7 +8,7 @@ I consider this project in late beta state, meaning it is fully functional judgi
 * https://github.com/fablabnbg/inkscape-silhouette/releases <br>
   Scroll down to **Downloads** and click on the *.deb file.
 * If you get an error message about python-usb 1.0, then please try <pre>apt install python-pip python-setuptools
-pip install pyusb</pre>
+pip install --upgrade pyusb</pre>
   or
   <pre>apt install python-usb</pre>
 
