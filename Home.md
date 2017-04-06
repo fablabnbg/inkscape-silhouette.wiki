@@ -3,6 +3,8 @@ Inspired by the power of inkscape, and studying several other projects that atte
 
 I consider this project in late beta state, meaning it is fully functional judging from my tests, but I have a roadmap for further 'enhancements'. The photos below illustrate what we have so far. Testers welcome; I need your feedback (especially from Windows users, please)!
 
+There is also an article at [instructables](http://www.instructables.com/id/Inkscape-Silhouette-UbuntuRPi/) about this plugin.
+
 ### Linux installation ###
 
 * https://github.com/fablabnbg/inkscape-silhouette/releases <br>
