@@ -9,10 +9,10 @@ There is also an article at [instructables](http://www.instructables.com/id/Inks
 
 * https://github.com/fablabnbg/inkscape-silhouette/releases <br>
   Scroll down to **Downloads** and click on the *.deb file.
-* If you get an error message about python-usb 1.0, then please try <pre>apt install python-pip python-setuptools
-pip install --upgrade pyusb</pre>
+* If you get an error message about python3-usb 1.0, then please try <pre>apt install python3-pip python3-setuptools
+pip3 install --upgrade pyusb</pre>
   or
-  <pre>apt install python-usb</pre>
+  <pre>apt install python3-usb</pre>
 
 ### Windows Installation ###
 
